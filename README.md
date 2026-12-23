@@ -1,45 +1,77 @@
-# Hi, I'm Berke Durmuş 👋
+<img src="assets/hero.svg" width="100%" alt="Berke Durmuş, Full Stack Developer in İstanbul. I turn everyday work into software, and let AI agents handle the repetition.">
 
-**Full Stack Developer in İstanbul.** I build web applications, desktop tools and AI-assisted workflows, and I like running a project from the first analysis through to delivery.
+<p align="center">
+  <a href="https://berkedurmus.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://corevia.vercel.app"><b>Corevia</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/berke-durmus"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:bdevelopbusiness@gmail.com"><b>Email</b></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-berkedurmus.vercel.app-111827?style=flat-square)](https://berkedurmus.vercel.app)
-[![Corevia](https://img.shields.io/badge/Corevia-corevia.vercel.app-2563eb?style=flat-square)](https://corevia.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-berke--durmus-0a66c2?style=flat-square)](https://www.linkedin.com/in/berke-durmus)
+## Apps you can use today
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Berkedrms/corevia-travel-planner"><img src="https://raw.githubusercontent.com/Berkedrms/corevia-travel-planner/main/docs/screenshot.png" alt="Travel planner form"></a>
+      <h3><a href="https://github.com/Berkedrms/corevia-travel-planner">Corevia Travel Planner</a></h3>
+      A day-by-day trip plan shaped by your budget, time and interests.<br>
+      <sub>React · TypeScript · Gemini</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Berkedrms/scaffolding-website"><img src="https://raw.githubusercontent.com/Berkedrms/scaffolding-website/main/docs/screenshot.png" alt="Model İskele website"></a>
+      <h3><a href="https://github.com/Berkedrms/scaffolding-website">Model İskele</a></h3>
+      A company site whose story unfolds as you scroll.<br>
+      <sub>React · TypeScript · GSAP</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Berkedrms/corevia-cv-analyzer"><img src="https://raw.githubusercontent.com/Berkedrms/corevia-cv-analyzer/main/docs/screenshot.png" alt="CV analyzer upload screen"></a>
+      <h3><a href="https://github.com/Berkedrms/corevia-cv-analyzer">Corevia CV Analyzer</a></h3>
+      Finds what your résumé is missing, in Turkish or English.<br>
+      <sub>Python · Streamlit</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Berkedrms/corevia-transcribe"><img src="https://raw.githubusercontent.com/Berkedrms/corevia-transcribe/main/docs/screenshot.png" alt="Transcribe upload screen"></a>
+      <h3><a href="https://github.com/Berkedrms/corevia-transcribe">Corevia Transcribe</a></h3>
+      Turns Turkish audio and video into text you can edit.<br>
+      <sub>Python · Streamlit · FFmpeg</sub>
+    </td>
+  </tr>
+</table>
+
+Shopping for a size that is always sold out? [Corevia Stock Tracker](https://github.com/Berkedrms/corevia-stock-tracker) watches it from your system tray.
+
+## Corevia, my AI workspace
+
+<img src="assets/toolkit.svg" width="100%" alt="Map of the Corevia toolkit: Studio, Agents, Skills, Image Lab, Office 3D and Screen">
+
+Corevia brings the AI tools I rely on into one place. I choose, adapt and connect open-source projects, and credit each one.
+
+| Tool | Use it to | Built on |
+|---|---|---|
+| [Studio](https://github.com/Berkedrms/corevia-studio) | Draw an agent workflow and run it | [Sim](https://github.com/simstudioai/sim) |
+| [Agents](https://github.com/Berkedrms/corevia-agents) | Pick a specialist for software, healthcare IT or reporting | [agency-agents](https://github.com/msitarzewski/agency-agents) |
+| [Skills](https://github.com/Berkedrms/corevia-skills) | Give a coding assistant a ready playbook | [Antigravity Awesome Skills](https://github.com/sickn33/agentic-awesome-skills) |
+| [Image Lab](https://github.com/Berkedrms/corevia-image-lab) | Generate visuals with node-based pipelines | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) |
+| [Office 3D](https://github.com/Berkedrms/corevia-office-3d) | Watch agents work in a 3D office | [Claw3D](https://github.com/iamlukethedev/Claw3D) |
+| [Screen](https://github.com/Berkedrms/corevia-screen) | Record product demos | [OpenScreen](https://github.com/siddharthvaddem/openscreen) |
+
+<details>
+<summary><b>More from the toolkit</b></summary>
+
+- [Game Studio](https://github.com/Berkedrms/corevia-game-studio), a game team structure for Claude Code, built on [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)
+- [Godot](https://github.com/Berkedrms/corevia-godot), from a written idea to a Godot 4 project, built on [Godogen](https://github.com/htdt/godogen)
+- [Dev Team](https://github.com/Berkedrms/corevia-dev-team), agents, hooks and rules for software teams, built on [vibecosystem](https://github.com/vibeeval/vibecosystem)
+- [Code Kit](https://github.com/Berkedrms/corevia-code-kit), a Claude Code reference pack, built on [Everything Claude Code](https://github.com/affaan-m/ECC)
+- [Library](https://github.com/Berkedrms/corevia-library), 34 profession agents, built on Claude Agents Library by [AI Agents Kit](https://www.aiagentskit.com)
+
+</details>
 
 ## What I work with
 
-**Web:** TypeScript, JavaScript, React, Vue, Angular, Node.js, Vite, Tailwind CSS  
-**Backend:** C#, .NET, Python, Django  
-**Mobile:** Flutter, Kotlin, Swift  
-**Data and cloud:** PostgreSQL, MySQL, MongoDB, Azure, Google Cloud  
-**AI tooling:** Claude Code, Gemini API, agent libraries, workflow automation
+<img src="assets/stack.svg" width="100%" alt="Web: TypeScript, React, Vue, Angular, Node.js, Tailwind CSS. Backend: C#, .NET, Python, Django. Mobile: Flutter, Kotlin, Swift. Data and cloud: PostgreSQL, MySQL, MongoDB, Azure, Google Cloud. AI tooling: Claude Code, Gemini API, agent workflows.">
 
-Currently learning Vue.js and Django. Open to collaborating on React and React Native.  
-📫 [bdevelopbusiness@gmail.com](mailto:bdevelopbusiness@gmail.com)
+## Türkçe
 
-## Projects
-
-| Project | What it does |
-|---|---|
-| [CV-Analyzer](https://github.com/Berkedrms/CV-Analyzer-main) | Reads a PDF résumé and suggests improvements, in Turkish or English |
-| [stock-tracker](https://github.com/Berkedrms/stock-tracker) | Desktop app that watches product sizes and notifies you when they are back in stock |
-| [speech-to-text](https://github.com/Berkedrms/speech-to-text) | Turns audio and video files into editable Turkish text |
-| [travel-planner](https://github.com/Berkedrms/travel-planner) | Creates travel plans from your budget, duration and style |
-| [scaffolding-website](https://github.com/Berkedrms/scaffolding-website) | Company site for scaffolding and formwork systems, with scroll animation |
-| [game-website](https://github.com/Berkedrms/game-website) | Game landing page with sign-in and a player dashboard |
-
-## The Corevia toolkit
-
-Corevia is where I bring together the AI tools I work with. These repositories are built on open-source projects, and each README names the original.
-
-| Repository | Role | Built on |
-|---|---|---|
-| [corevia-studio](https://github.com/Berkedrms/corevia-studio) | Automation canvas | Sim |
-| [ComfyUI-Corevia](https://github.com/Berkedrms/ComfyUI-Corevia) | Image station | ComfyUI |
-| [Claw3D-Office](https://github.com/Berkedrms/Claw3D-Office) | 3D office view | Claw3D |
-| [corevia-screen](https://github.com/Berkedrms/corevia-screen) | Screen recording | OpenScreen |
-| [theagency](https://github.com/Berkedrms/theagency) | Agent catalogue | agency-agents |
-
----
-
-🇹🇷 İstanbul'da yaşayan bir Full Stack Developer'ım. Web uygulamaları, masaüstü araçları ve yapay zekâ destekli iş akışları geliştiriyorum.
+İstanbul'da yaşayan bir Full Stack Developer'ım. Günlük işleri yazılıma dönüştürüyor, tekrar eden kısımları yapay zekâ ajanlarına bırakıyorum. React veya React Native projelerinde birlikte çalışmak istersen [bana yaz](mailto:bdevelopbusiness@gmail.com).
