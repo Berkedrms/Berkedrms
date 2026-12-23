@@ -1,37 +1,45 @@
-Hi 👋 My name is Berke Durmus
-=============================
+# Hi, I'm Berke Durmuş 👋
 
-Full Stack Developer
---------------------
+**Full Stack Developer in İstanbul.** I build web applications, desktop tools and AI-assisted workflows, and I like running a project from the first analysis through to delivery.
 
-During my work experience, I adopted a working style that allows me to manage and
+[![Portfolio](https://img.shields.io/badge/Portfolio-berkedurmus.vercel.app-111827?style=flat-square)](https://berkedurmus.vercel.app)
+[![Corevia](https://img.shields.io/badge/Corevia-corevia.vercel.app-2563eb?style=flat-square)](https://corevia.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-berke--durmus-0a66c2?style=flat-square)](https://www.linkedin.com/in/berke-durmus)
 
-analyze project processes and develop them as a Full Stack Developer
+## What I work with
 
-* 🌍  I'm based in İstanbul, Turkey
-* ✉️  You can contact me at [bdevelopbusiness@gmail.com](mailto:bdevelopbusiness@gmail.com)
-* 🧠  I'm currently learning Vue.Js, Django
-* 👥  I'm looking to collaborate on React, React Native
+**Web:** TypeScript, JavaScript, React, Vue, Angular, Node.js, Vite, Tailwind CSS  
+**Backend:** C#, .NET, Python, Django  
+**Mobile:** Flutter, Kotlin, Swift  
+**Data and cloud:** PostgreSQL, MySQL, MongoDB, Azure, Google Cloud  
+**AI tooling:** Claude Code, Gemini API, agent libraries, workflow automation
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" alt="C#" title="C#" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/swift-colored.svg" alt="Swift" title="Swift" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://kotlinlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kotlin-colored.svg" alt="Kotlin" title="Kotlin" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://vuejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vuejs-colored.svg" alt="Vue" title="Vue" width="36" height="36" /></a><a href="https://angular.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/angularjs-colored.svg" alt="Angular" title="Angular" width="36" height="36" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" alt="Vite" title="Vite" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" alt="MongoDB" title="MongoDB" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a><a href="https://portal.azure.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/azure-colored.svg" alt="Microsoft Azure" title="Microsoft Azure" width="36" height="36" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" alt="Google Cloud" title="Google Cloud" width="36" height="36" /></a><a href="https://webflow.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/webflow-colored.svg" alt="Webflow" title="Webflow" width="36" height="36" /></a><a href="https://wordpress.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/wordpress-colored.svg" alt="Wordpress" title="Wordpress" width="36" height="36" /></a><a href="https://store.arduino.cc/?gclid=Cj0KCQjw2eilBhCCARIsAG0Pf8uueBifykWcsSS4LPESeGQfxGVKJYnzV7bz471XfknQJy_1VINVWM8aAkLtEALw_wcB" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/arduino-colored.svg" alt="Arduino" title="Arduino" width="36" height="36" /></a><a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" alt=".NET" title=".NET" width="36" height="36" /></a><a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/django-colored-dark.svg" alt="Django" title="Django" width="36" height="36" /></a><a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" alt="Flutter" title="Flutter" width="36" height="36" /></a>
-</p>
+Currently learning Vue.js and Django. Open to collaborating on React and React Native.  
+📫 [bdevelopbusiness@gmail.com](mailto:bdevelopbusiness@gmail.com)
 
-### Socials
+## Projects
 
-<p align="left"> <a href="https://www.github.com/Berkedrms" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.gitlab.com/Berkedrms" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/gitlab.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/gitlab.svg" width="32" height="32" alt="GitLab" title="GitLab" /> </picture> </a> <a href="https://www.linkedin.com/in/berke-durmus-517589283/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
-<a href="https://www.github.com/Berkedrms" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/Berkedrms?logo=github&style=for-the-badge&color=0891b2&labelColor=000000" /></a>
-### Badges
+| Project | What it does |
+|---|---|
+| [CV-Analyzer](https://github.com/Berkedrms/CV-Analyzer-main) | Reads a PDF résumé and suggests improvements, in Turkish or English |
+| [stock-tracker](https://github.com/Berkedrms/stock-tracker) | Desktop app that watches product sizes and notifies you when they are back in stock |
+| [speech-to-text](https://github.com/Berkedrms/speech-to-text) | Turns audio and video files into editable Turkish text |
+| [travel-planner](https://github.com/Berkedrms/travel-planner) | Creates travel plans from your budget, duration and style |
+| [scaffolding-website](https://github.com/Berkedrms/scaffolding-website) | Company site for scaffolding and formwork systems, with scroll animation |
+| [game-website](https://github.com/Berkedrms/game-website) | Game landing page with sign-in and a player dashboard |
 
-<b>My GitHub Stats</b>
+## The Corevia toolkit
 
-<a href="http://www.github.com/Berkedrms"><img src="https://github-readme-stats.vercel.app/api?username=Berkedrms&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=84cc16&icon_color=0891b2&bg_color=000000&hide_border=true&show_icons=true" alt="Berkedrms's GitHub stats" /></a>
+Corevia is where I bring together the AI tools I work with. These repositories are built on open-source projects, and each README names the original.
 
-<a href="http://www.github.com/Berkedrms"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Berkedrms&stroke=84cc16&background=000000&ring=0891b2&fire=0891b2&currStreakNum=84cc16&currStreakLabel=0891b2&sideNums=84cc16&sideLabels=84cc16&dates=84cc16&hide_border=true" /></a>
+| Repository | Role | Built on |
+|---|---|---|
+| [corevia-studio](https://github.com/Berkedrms/corevia-studio) | Automation canvas | Sim |
+| [ComfyUI-Corevia](https://github.com/Berkedrms/ComfyUI-Corevia) | Image station | ComfyUI |
+| [Claw3D-Office](https://github.com/Berkedrms/Claw3D-Office) | 3D office view | Claw3D |
+| [corevia-screen](https://github.com/Berkedrms/corevia-screen) | Screen recording | OpenScreen |
+| [theagency](https://github.com/Berkedrms/theagency) | Agent catalogue | agency-agents |
 
-<a href="https://github.com/Berkedrms" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Berkedrms&langs_count=10&title_color=0891b2&text_color=84cc16&icon_color=0891b2&bg_color=000000&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+---
 
-<b>Top Repositories</b>
-
-<div width="100%" align="center"></div><br /><br /><br /><br /><br /><br /><br />
+🇹🇷 İstanbul'da yaşayan bir Full Stack Developer'ım. Web uygulamaları, masaüstü araçları ve yapay zekâ destekli iş akışları geliştiriyorum.
