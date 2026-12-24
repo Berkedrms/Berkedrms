@@ -7,46 +7,58 @@
   <a href="mailto:bdevelopbusiness@gmail.com"><b>Email</b></a>
 </p>
 
-## Apps you can use today
+## About me
+
+I'm a full stack developer in İstanbul. I design and build websites, mobile apps, games and AI tools, from the first screen to the server behind it.
+
+- **On my Mac**, I build iOS apps in Xcode, with CocoaPods, Swift and React Native.
+- **On the web**, I work mostly with React and TypeScript, and use Three.js when a product needs 3D.
+- **With AI**, I run Qwen and DeepSeek locally through Ollama, and use Claude, GPT, Gemini and Kimi for different kinds of work.
+
+## What I'm building
+
+### FitHome
+
+<img src="assets/fithome.gif" width="100%" alt="FitHome walkthrough: a villa floor plan in 2D, the same villa in a rotating 3D scene, the smart home screen and the furniture library">
+
+Draw a home in 2D, then explore it in 3D. FitHome checks whether the furniture fits, brings smart home devices into the same model, and speaks Turkish, English and German.
+
+<sub>React · TypeScript · Three.js · Zustand · mobile app with Expo, React Native and Apple RoomPlan</sub>
+
+### Corevia Labs
+
+<img src="assets/corevia-labs.gif" width="100%" alt="Corevia Labs walkthrough: AI agents working in a 3D office, the agent catalog, the chat screen and the planner reports">
+
+An office for 76 AI agents. Give the team a task, watch it move from desk to desk, and approve the result before it is final. It can run on local models, so work can stay on your own machine.
+
+<sub>React · TypeScript · React Three Fiber · Python · FastAPI · PostgreSQL · Ollama · Docker. Shown with sample data.</sub>
+
+### On mobile
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Berkedrms/corevia-travel-planner"><img src="https://raw.githubusercontent.com/Berkedrms/corevia-travel-planner/main/docs/screenshot.png" alt="Travel planner form"></a>
-      <h3><a href="https://github.com/Berkedrms/corevia-travel-planner">Corevia Travel Planner</a></h3>
-      A day-by-day trip plan shaped by your budget, time and interests.<br>
-      <sub>React · TypeScript · Gemini</sub>
+      <img src="assets/new-star-baller.svg" width="100%" alt="New Star Baller, demo video coming">
+      <h3>New Star Baller</h3>
+      A basketball career game for iOS and Android. You play the four moments that decide each match, and your choices shape the career in between.<br>
+      <sub>Unity 6 · C# · URP · working title</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Berkedrms/scaffolding-website"><img src="https://raw.githubusercontent.com/Berkedrms/scaffolding-website/main/docs/screenshot.png" alt="Model İskele website"></a>
-      <h3><a href="https://github.com/Berkedrms/scaffolding-website">Model İskele</a></h3>
-      A company site whose story unfolds as you scroll.<br>
-      <sub>React · TypeScript · GSAP</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Berkedrms/corevia-cv-analyzer"><img src="https://raw.githubusercontent.com/Berkedrms/corevia-cv-analyzer/main/docs/screenshot.png" alt="CV analyzer upload screen"></a>
-      <h3><a href="https://github.com/Berkedrms/corevia-cv-analyzer">Corevia CV Analyzer</a></h3>
-      Finds what your résumé is missing, in Turkish or English.<br>
-      <sub>Python · Streamlit</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Berkedrms/corevia-transcribe"><img src="https://raw.githubusercontent.com/Berkedrms/corevia-transcribe/main/docs/screenshot.png" alt="Transcribe upload screen"></a>
-      <h3><a href="https://github.com/Berkedrms/corevia-transcribe">Corevia Transcribe</a></h3>
-      Turns Turkish audio and video into text you can edit.<br>
-      <sub>Python · Streamlit · FFmpeg</sub>
+      <img src="assets/madap.svg" width="100%" alt="MADAP, demo video coming">
+      <h3>MADAP</h3>
+      A health app with an AI assistant you can type or talk to. Appointments, lab results and prescriptions sit in the same place.<br>
+      <sub>React Native · Xcode · CocoaPods · Next.js · FastAPI · .NET · Ollama</sub>
     </td>
   </tr>
 </table>
 
-Shopping for a size that is always sold out? [Corevia Stock Tracker](https://github.com/Berkedrms/corevia-stock-tracker) watches it from your system tray.
+<sub>These four projects are in development and their code is private.</sub>
 
-## Corevia, my AI workspace
+## The Corevia toolkit
 
 <img src="assets/toolkit.svg" width="100%" alt="Map of the Corevia toolkit: Studio, Agents, Skills, Image Lab, Office 3D and Screen">
 
-Corevia brings the AI tools I rely on into one place. I choose, adapt and connect open-source projects, and credit each one.
+These public repositories bring the AI tools I rely on into one place. I choose, adapt and connect open-source projects, and credit each one.
 
 | Tool | Use it to | Built on |
 |---|---|---|
@@ -70,8 +82,8 @@ Corevia brings the AI tools I rely on into one place. I choose, adapt and connec
 
 ## What I work with
 
-<img src="assets/stack.svg" width="100%" alt="Web: TypeScript, React, Vue, Angular, Node.js, Tailwind CSS. Backend: C#, .NET, Python, Django. Mobile: Flutter, Kotlin, Swift. Data and cloud: PostgreSQL, MySQL, MongoDB, Azure, Google Cloud. AI tooling: Claude Code, Gemini API, agent workflows.">
+<img src="assets/stack.svg" width="100%" alt="Web: TypeScript, React, Next.js, Vue, Angular, Node.js, Tailwind CSS, Vite, Three.js. Backend: C#, .NET, Python, FastAPI, Django, REST APIs. Apple and mobile: Xcode, Swift, CocoaPods, React Native, Expo, RoomPlan, Flutter, Kotlin. Games: Unity, C#, URP, Cinemachine, Input System. Data and cloud: PostgreSQL, pgvector, SQL Server, MySQL, MongoDB, Docker, Azure, Google Cloud. Local AI: Ollama, Qwen, DeepSeek, nomic-embed, faster-whisper, ComfyUI. Cloud AI: Claude, GPT, Gemini, Kimi. AI engineering: Claude Code, Codex, AI agents, RAG, MCP, Prompt design.">
 
 ## Türkçe
 
-İstanbul'da yaşayan bir Full Stack Developer'ım. Günlük işleri yazılıma dönüştürüyor, tekrar eden kısımları yapay zekâ ajanlarına bırakıyorum. React veya React Native projelerinde birlikte çalışmak istersen [bana yaz](mailto:bdevelopbusiness@gmail.com).
+İstanbul'da yaşayan bir Full Stack Developer'ım. Web siteleri, mobil uygulamalar, oyunlar ve yapay zekâ araçları geliştiriyorum. iOS tarafında Mac'imde Xcode ve CocoaPods ile çalışıyor, Qwen ve DeepSeek gibi modelleri Ollama ile kendi bilgisayarımda çalıştırıyorum. Şu an FitHome, Corevia Labs, New Star Baller ve MADAP üzerinde çalışıyorum. Birlikte bir şey yapmak istersen [bana yaz](mailto:bdevelopbusiness@gmail.com).
